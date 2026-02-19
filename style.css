@@ -1,0 +1,91 @@
+/* Css Variables */
+:root {
+    --main-bg: #f9f9f9;
+    --main-color: #34495e;
+    --highligt: #e74c3c;
+}
+
+/* Global Styles */
+body {
+    margin: 0;
+    font-family: Verdana, sans-serif;
+    background: var(--main-bg);
+    color: var(--main-color);
+}
+
+/* Header and Navigation */
+header {
+    background: var(--main-color);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+nav {
+    display: flex; /* Flexbox */
+    justify-content: center;
+    gap: 25px;
+    margin-top: 10px;
+}
+
+nav a {
+    padding: 6px 12 px;
+    border-radius: 4px;
+}
+
+nav a:hover { background: var(--highlight); color: white;}
+
+/* MAIN Form*/
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+}
+
+.form-container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    width: 320px;
+}
+
+.form-container h2 { text-align: center; margin-bottom: 20px;}
+
+/* Form Inputs */
+input [type="email"], input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+  
+input:focus {
+    outline: none;
+    border-color: var(--highlight);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: var(--main-color);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10;
+}
+
+button:hover { background: var(--highlight);}
+
+/* Footer */
+footer{
+    text-align: center;
+    background: var(--main-color);
+    color: white;
+    padding: 15px 0;
+}
+

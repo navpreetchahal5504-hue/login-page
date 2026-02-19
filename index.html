@@ -3,202 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Page - COMP1002 Midterm Exam</title>
-    <style>
-        /* CSS Requirements: Use at least 2 CSS variables */
-        :root {
-            --primary-color: #4a90e2;
-            --secondary-color: #f5f5f5;
-            --text-color: #333;
-            --border-color: #ddd;
-            --hover-color: #357abd;
-            --focus-outline: 3px solid rgba(74, 144, 226, 0.4);
-        }
-
-        /* CSS Requirements: Use at least three different types of selectors */
-        
-        /* Element selector */
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            margin: 0;
-            padding: 0;
-            color: var(--text-color);
-            background-color: var(--secondary-color);
-        }
-
-        /* Descendant selector */
-        header nav ul {
-            list-style: none;
-            margin: 0;
-            padding: 0;
-        }
-
-        /* Class selector */
-        .login-container {
-            max-width: 400px;
-            margin: 50px auto;
-            padding: 30px;
-            background-color: white;
-            border-radius: 8px;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-        }
-
-        /* ID selector */
-        #login-heading {
-            text-align: center;
-            margin-bottom: 30px;
-            color: var(--primary-color);
-        }
-
-        /* Pseudo-class selector for interactive state */
-        .nav-link:hover {
-            color: var(--hover-color);
-            text-decoration: underline;
-        }
-
-        .submit-btn:focus {
-            outline: var(--focus-outline);
-            outline-offset: 2px;
-        }
-
-        input:focus {
-            outline: var(--focus-outline);
-            outline-offset: 2px;
-        }
-
-        /* CSS Requirements: Use Flexbox in the navigation only */
-        nav {
-            background-color: white;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-        }
-
-        nav ul {
-            display: flex;
-            justify-content: flex-start;
-            align-items: center;
-            padding: 15px 20px;
-            gap: 25px;
-        }
-
-        /* Form styling - CSS Requirements: Style the form so inputs and button do not appear as default browser styling */
-        .login-form {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
-
-        .form-group {
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-        }
-
-        .form-group label {
-            font-weight: 600;
-            font-size: 14px;
-        }
-
-        .form-group input {
-            padding: 12px 15px;
-            border: 2px solid var(--border-color);
-            border-radius: 5px;
-            font-size: 16px;
-            transition: border-color 0.3s ease;
-            background-color: #fafafa;
-        }
-
-        .form-group input:hover {
-            border-color: var(--primary-color);
-        }
-
-        .submit-btn {
-            padding: 12px 20px;
-            background-color: var(--primary-color);
-            color: white;
-            border: none;
-            border-radius: 5px;
-            font-size: 16px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: background-color 0.3s ease;
-        }
-
-        .submit-btn:hover {
-            background-color: var(--hover-color);
-        }
-
-        /* Additional selectors for variety */
-        header {
-            background-color: white;
-        }
-
-        .nav-link {
-            text-decoration: none;
-            color: var(--text-color);
-            font-weight: 500;
-            transition: color 0.3s ease;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: white;
-            margin-top: auto;
-            border-top: 1px solid var(--border-color);
-        }
-    </style>
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-    <!-- HTML Requirements: Semantic layout using <header>, <main>, and <footer> -->
+<body>
     <header>
-        <!-- HTML Requirements: A navigation bar inside <nav> with at least 3 links -->
+        <h1>Minimalist site</h1>
         <nav>
-            <ul>
-                <li><a href="#" class="nav-link">Home</a></li>
-                <li><a href="#" class="nav-link">About</a></li>
-                <li><a href="#" class="nav-link">Contact</a></li>
-                <li><a href="#" class="nav-link">Login</a></li>
-            </ul>
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">contact</a>
         </nav>
     </header>
+<main>
+    <form class="form-container">
+        <h2>Login</h2>
+        <label for="email">Email</label>
+        <input type="email" id="email" required placeholder="Enter email">
 
-    <main>
-        <div class="login-container">
-            <h1 id="login-heading">Welcome Back</h1>
-            
-            <!-- HTML Requirements: A login form that includes email, password, and submit button -->
-            <form class="login-form" action="#" method="POST">
-                <div class="form-group">
-                    <label for="email">Email Address</label>
-                    <!-- HTML Requirements: An email input using type="email" and required -->
-                    <input 
-                        type="email" 
-                        id="email" 
-                        name="email" 
-                        placeholder="Enter your email" 
-                        required
-                    >
-                </div>
-                
-                <div class="form-group">
-                    <label for="password">Password</label>
-                    <!-- HTML Requirements: A password input using type="password" and required -->
-                    <input 
-                        type="password" 
-                        id="password" 
-                        name="password" 
-                        placeholder="Enter your password" 
-                        required
-                    >
-                </div>
-                
-                <!-- HTML Requirements: A submit button -->
-                <button type="submit" class="submit-btn">Sign In</button>
-            </form>
-        </div>
-    </main>
+        <label for="password">Password</label>
+        <input type="password" id="password" required placeholder="Enter password">
 
-    <footer>
-        <p>&copy; 2024 COMP1002 Midterm Exam. All rights reserved.</p>
-    </footer>
+        <button type="submit">Login</button>
+        </form>
+</main> 
+
+<footer>
+    &copy;2026 Minimalist Site
+</footer>
 </body>
 </html>
